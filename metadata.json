@@ -1,0 +1,6 @@
+{
+  "name": "الذاكر | بوت الأذكار ومواقيت الصلاة",
+  "description": "منصة وبوت تيليجرام ديني متكامل لعرض وقراءة الآيات القرآنية، الأذكار اليومية، وحساب الوقت المتبقي للصلوات الخمس بدقة متناهية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
